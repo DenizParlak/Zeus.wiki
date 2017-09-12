@@ -73,3 +73,22 @@ python, pip, aws-cli, sh
 ## Supported Platforms
 
 Major Linux distros (Red Hat & Debian derivates) and OSX.
+
+# Usage
+
+git clone https://github.com/DenizParlak/Zeus.git
+cd Zeus
+chmod +x zeus.sh
+./zeus.sh
+
+## Parameters
+
+-n - no ask for fixing to WARNING reports.
+-s - just check selected function.
+
+### Usage Examples
+
+./zeus.sh
+./zeus.sh -n 1
+./zeus.sh -s func14
+./zeus.sh -s func2
